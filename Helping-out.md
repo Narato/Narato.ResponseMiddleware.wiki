@@ -1,5 +1,3 @@
-# Helping out
-
 IMPORTANT NOTE
 ===
 By default, the CLI tools will try to use the highest version of dotnet core to build the project.
